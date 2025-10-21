@@ -1,0 +1,8 @@
+@extends('layouts.app')
+@section('judulpage', 'Welcome Page')
+@section('konten')
+<div class="container">
+    <h1 class="text-center">Welcome</h1>
+    
+</div>
+@endsection
